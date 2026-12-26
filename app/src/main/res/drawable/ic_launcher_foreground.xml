@@ -1,0 +1,6 @@
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/logo"
+    android:insetLeft="18dp"
+    android:insetRight="18dp"
+    android:insetTop="16.75dp"
+    android:insetBottom="16.75dp" />

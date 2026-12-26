@@ -1,0 +1,9 @@
+<!-- One-colour version of the logo, for the status bar and themed icons. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M6,3a4,4 0,1 1,-0.01 0z M18,3a4,4 0,1 1,-0.01 0z M12,14a4,4 0,1 1,-0.01 0z" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="1.4" android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M10,7l1,-1.2l1,2.4l1,-2.4l1,1.2 M6.5,11.5l2.2,0.6l-0.6,2l2.2,0.6 M17.5,11.5l-2.2,0.6l0.6,2l-2.2,0.6" />
+</vector>
